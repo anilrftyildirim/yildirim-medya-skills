@@ -22,3 +22,8 @@ Record source, timestamp, market, device, scope and sample size for every measur
 
 ## Acceptance checks
 Every critical issue has a reproducible observation; sampled audits never claim full coverage. If no tools return evidence, deliver an explicit blocker, not a fabricated audit.
+
+## Bundled resources
+- If connector access fails, follow [integration error handling](references/integration-errors.md).
+- Analyze a saved HTML file with `python scripts/analyze_html.py page.html` (from this skill directory). This is a static offline check, not a crawler or rich-result eligibility validator.
+- Use [audit report](assets/audit-report.md) for evidence-backed output.
