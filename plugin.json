@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "yildirim-medya-skills",
+  "version": "0.1.0",
+  "description": "Evidence-driven SEO, marketing, design and development workflows.",
+  "author": {
+    "name": "Yildirim Medya"
+  },
+  "repository": "https://github.com/anilrftyildirim/yildirim-medya-skills"
+}
